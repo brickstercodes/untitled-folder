@@ -1,0 +1,8 @@
+opencv-python
+deepface
+tf_keras
+face_recognition
+pillow
+numpy
+streamlit
+streamlit-webrtc
